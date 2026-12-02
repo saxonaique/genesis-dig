@@ -1,0 +1,23 @@
+{
+  "version": "0.8",
+  "seed": 20261202,
+  "reproduction_phase_steps": 1800,
+  "autonomous_phase_steps": 1800,
+  "initial_units_0_7": 29,
+  "descendants_extracted": 26,
+  "parent_units_removed": 29,
+  "initial_daughter_only_clusters": 11,
+  "final_clusters": 1,
+  "final_cluster_sizes": [
+    26
+  ],
+  "final_links_above_threshold": 93,
+  "cross_lineage_links_above_threshold": 27,
+  "mean_abs_phi_at_extraction": 0.1907410305531347,
+  "mean_abs_phi_final": 0.4134398386042938,
+  "max_abs_phi_final": 3.645267836639515,
+  "mean_abs_memory_at_extraction": 0.051526587751668296,
+  "mean_abs_memory_final": 0.1466174390691462,
+  "threshold": 0.16,
+  "note": "Solo las descendientes continúan. Se conserva el campo y la memoria del entorno en el instante de extracción. No hay nuevas reproducciones durante la fase autónoma."
+}
