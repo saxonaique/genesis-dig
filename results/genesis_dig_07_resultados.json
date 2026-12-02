@@ -1,0 +1,17 @@
+{
+  "version": "0.7",
+  "seed": 20261202,
+  "steps": 1800,
+  "grid": [100, 100],
+  "initial_structures": 7,
+  "initial_units": 29,
+  "final_units": 55,
+  "birth_events": 26,
+  "final_organizations": 2,
+  "final_organization_sizes": [31, 24],
+  "cross_lineage_links_above_threshold": 86,
+  "mean_abs_phi": 0.1907410305531347,
+  "max_abs_phi": 3.3299945259455908,
+  "mean_abs_memory": 0.051526587751668296,
+  "interpretation_note": "Organizaciones = componentes conexos de la red global con umbral 0.16; el umbral es una convención del modelo."
+}
