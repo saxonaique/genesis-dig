@@ -1,0 +1,6 @@
+DIG-006-PREP-CONTROLS-001
+Python executable: /opt/pyvenv/bin/python
+pytest: 8 passed
+Experiment process: exit code 0
+Domain: D_5 (6 terms)
+Substantive DIG-006: NOT OPENED
