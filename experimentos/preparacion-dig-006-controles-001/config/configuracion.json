@@ -1,0 +1,18 @@
+{
+  "experiment_id": "DIG-006-PREP-CONTROLS-001",
+  "author": "JMPR",
+  "domain_N": 5,
+  "domain_terms": ["T_0", "T_1", "T_2", "T_3", "T_4", "T_5"],
+  "generator": "T_n = delta^n(s_0)",
+  "vocabulary": ["A", "B"],
+  "cases": 5,
+  "guardrails": {
+    "core": "E2 + R-NE + G1 unchanged",
+    "G2": "outside core",
+    "gamma": "auxiliary formal tool only",
+    "E3": "not established",
+    "problem_12": "reserved",
+    "no_physical_spatial_temporal_dynamic_informational_thermodynamic_reification": true
+  },
+  "note": "P1 checks a finite declared library of previously examined depth-derived partitions; it is not a universal test of all functions of depth."
+}
