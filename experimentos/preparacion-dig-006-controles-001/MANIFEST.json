@@ -1,20 +1,77 @@
 {
   "experiment_id": "DIG-006-PREP-CONTROLS-001",
   "author": "JMPR",
-  "archival_status": "partial_pending_zip_asset_upload_and_hash_reconciliation",
+  "archival_status": "partial_pending_binary_zip_upload_and_byte_hash_reconciliation",
+  "repository": "saxonaique/genesis-dig",
+  "repository_path": "experimentos/preparacion-dig-006-controles-001/",
   "files": [
-    {"path":"src/dig006_preparatoria.py","role":"source_code","provenance":"uploaded_text_copy_of_executed_local_source"},
-    {"path":"tests/test_dig006_preparatoria.py","role":"tests","provenance":"uploaded_text_copy_of_executed_local_tests"},
-    {"path":"config/configuracion.json","role":"configuration","provenance":"uploaded_text_copy_of_local_config"},
-    {"path":"results/resultados.json","role":"results","provenance":"uploaded_summary_copy_of_local_results"},
-    {"path":"logs/pytest.log","role":"test_log","provenance":"uploaded_text_copy_of_local_log"},
-    {"path":"logs/registro_ejecucion.txt","role":"execution_log","provenance":"uploaded_text_copy_of_local_log"},
-    {"path":"report/INFORME.md","role":"report","provenance":"uploaded_text_copy_of_local_report"},
-    {"path":"../../DIG-006_preparatoria_controles_JMPR.zip","role":"zip_bundle","provenance":"local_file_created; not uploaded to GitHub"}
+    {
+      "path": "src/dig006_preparatoria.py",
+      "role": "source_code",
+      "provenance": "uploaded_text_copy_of_local_executed_source",
+      "git_blob_sha": "c38b4e53e8000f203218bdd858187ff099628edc",
+      "local_sha256": "fa7fba2ca401c3e2e7ef578331ffa61bf9ecdbb14ab6a2f6134dd72f2aa5500c",
+      "byte_identical_verified": false
+    },
+    {
+      "path": "tests/test_dig006_preparatoria.py",
+      "role": "tests",
+      "provenance": "uploaded_text_copy_of_local_tests",
+      "git_blob_sha": "94373b3f2291942c37033f9cb7a83a1cf9e2951d",
+      "local_sha256": "0c2d426c7b21a50d9741f63bc0d8c441de5b9d46c8cceb6cac9a40be0a1726ac",
+      "byte_identical_verified": false
+    },
+    {
+      "path": "config/configuracion.json",
+      "role": "configuration",
+      "provenance": "uploaded_text_copy_of_local_configuration",
+      "git_blob_sha": "7a78c857f838cd3abecfb703884d670afbe82a74",
+      "local_sha256": "2ac5a3419814eb5f5f5e9165cf277bd4ace7534e0b8a079608569fb8125088d1",
+      "byte_identical_verified": false
+    },
+    {
+      "path": "results/resultados.json",
+      "role": "results",
+      "provenance": "uploaded_summary_copy_of_local_results",
+      "git_blob_sha": "8eca52fa17f3f031da1aea97f832f19be1a1fe56",
+      "local_sha256": "8883e77bc201762ae1bd9809fe61be7d80677555a021fae63643ae4ad985d677",
+      "byte_identical_verified": false
+    },
+    {
+      "path": "logs/pytest.log",
+      "role": "test_log",
+      "provenance": "uploaded_text_copy_of_local_test_log",
+      "git_blob_sha": "be1227806cf7fe26c1b7daf10e0051585a40241f",
+      "local_sha256": "81c6d9092d9050b0cbd76f9885765920f87273e308faa1a17f6bb34a9d096002",
+      "byte_identical_verified": false
+    },
+    {
+      "path": "logs/registro_ejecucion.txt",
+      "role": "execution_log",
+      "provenance": "uploaded_text_copy_of_local_execution_log",
+      "git_blob_sha": "7ffc10dc6476562dc0e1065d426b66e84c88f2ab",
+      "local_sha256": "9a1fb3eba3e6c6a151d4d8e720c1d658fdbf8fcf53ca189e071131ccfa357033",
+      "byte_identical_verified": false
+    },
+    {
+      "path": "report/INFORME.md",
+      "role": "report",
+      "provenance": "uploaded_text_copy_of_local_report",
+      "git_blob_sha": "6bd029fb8648802b9897e6e258f8c770304a86bc",
+      "local_sha256": "8220b740c087304eb2f34f914c6e3b2126d8f0c5e34b959a92e71aef4e3acc82",
+      "byte_identical_verified": false
+    }
   ],
+  "local_bundle": {
+    "path": "/mnt/data/DIG-006_preparatoria_controles_JMPR.zip",
+    "sha256": "898eb3dc19e011e8fdbaadf83c159d6eb183e291e1a662c488be1741c67a0307",
+    "status": "created_locally_not_uploaded_to_GitHub"
+  },
   "notes": [
-    "GitHub text files are archival copies; verify exact byte-for-byte hashes against local originals before marking complete_verified.",
-    "The ZIP remains a local artifact because this connector workflow does not expose a binary release-asset upload action.",
-    "The experiment is preparatory only. DIG-006 substantive remains unopened."
+    "GitHub copies have been fetched successfully and their Git blob SHAs recorded.",
+    "Local SHA-256 values are recorded from the executed local package; byte-for-byte equivalence with GitHub copies has not been verified.",
+    "The ZIP remains local because the available GitHub connector workflow does not provide a binary release-asset upload action.",
+    "The experiment is preparatory only. DIG-006 substantive remains unopened.",
+    "Case 5 is a synthetic predeclared fixture, not an independently justified structural candidate."
   ]
 }
