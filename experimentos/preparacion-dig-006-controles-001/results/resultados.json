@@ -1,0 +1,20 @@
+{
+  "experiment_id": "DIG-006-PREP-CONTROLS-001",
+  "author": "JMPR",
+  "domain": {"N": 5, "terms": ["T_0", "T_1", "T_2", "T_3", "T_4", "T_5"], "definition": "T_n = delta^n(s_0)"},
+  "vocabulary": {"declared": ["A", "B"], "case_2_alternate": ["X", "Y"]},
+  "results": [
+    {"case":"case_1_identical","representationally_equivalent":true,"P1_known_G1_reduction_template":{"delta_1":null,"delta_2":null},"P3_reorder_invariance_verified":true,"expected_verdict":"no_difference","observed_verdict":"no_difference"},
+    {"case":"case_2_bijective_relabel","representationally_equivalent":true,"P1_known_G1_reduction_template":{"delta_1":null,"delta_2":null},"P3_reorder_invariance_verified":true,"expected_verdict":"representational_artifact","observed_verdict":"representational_artifact"},
+    {"case":"case_3_reorder_notation","representationally_equivalent":true,"P1_known_G1_reduction_template":{"delta_1":null,"delta_2":null},"P3_reorder_invariance_verified":true,"expected_verdict":"representational_artifact","observed_verdict":"representational_artifact"},
+    {"case":"case_4_arbitrary_external_assignment","representationally_equivalent":false,"P1_known_G1_reduction_template":{"delta_1":null,"delta_2":null},"P3_reorder_invariance_verified":true,"expected_verdict":"arbitrary_external_assignment_no_structural_evidence","observed_verdict":"arbitrary_external_assignment_no_structural_evidence"},
+    {"case":"case_5_preregistered_external_rule","representationally_equivalent":false,"P1_known_G1_reduction_template":{"delta_1":null,"delta_2":null},"P3_reorder_invariance_verified":true,"expected_verdict":"candidate_for_further_review_only","observed_verdict":"candidate_for_further_review_only"}
+  ],
+  "method": {
+    "P1": "finite screen: constant, singleton identity, residues modulo 2, 3, 4; not universal",
+    "P2": "canonical partition signature removes bijective value-name changes",
+    "P3": "canonical domain ordering; notation excluded; reversed order checked in all cases"
+  },
+  "interpretive_limit": "A non-equivalent partition may be arbitrary external assignment. Neither provenance nor persistence establishes structural independence from G1.",
+  "status": "preparatory_controls_executed; DIG-006_substantive_not_opened"
+}
